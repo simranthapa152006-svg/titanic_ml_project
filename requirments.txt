@@ -1,6 +1,6 @@
 streamlit
 pandas
-numpy
+NumPy
 matplotlib
 seaborn
 scikit-learn
